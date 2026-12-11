@@ -1,16 +1,15 @@
 # Temas para Biscoitos — Kellen Cortadores Personalizados
 
-Catálogo de temas para cortadores de biscoito, organizado a partir das ideias guardadas no Instagram da Kellen.
+Mural de inspiração com temas para biscoitos, organizado a partir das ideias guardadas no Instagram da Kellen. Não é uma loja nem um catálogo de encomendas: as clientes consultam as ideias e clicam no post original para conhecer o trabalho de quem criou.
 
 - Instagram: [@kellencortadorespersonalizados](https://www.instagram.com/kellencortadorespersonalizados/)
-- Pedidos pelo WhatsApp: (12) 98854-8845 — https://wa.me/5512988548845
 - Site: https://kellencortadores.github.io/temas-para-biscoitos/
 
 ## Como funciona
 
-Cada tema tem uma página própria com os modelos daquele tema, agrupados por subtema, com busca e filtro. Cada modelo traz o crédito ao criador do post original e um botão de WhatsApp com a mensagem já preenchida para encomendar o cortador.
+Cada tema tem uma página própria com as ideias daquele tema, agrupadas por subtema, com busca e filtro. Cada ideia traz a prévia da foto do post original, o crédito ao criador e um botão “Ver post original” que leva ao Instagram de quem criou.
 
-Os preços são sob consulta no WhatsApp. As ilustrações das páginas são próprias; as fotos originais dos posts pertencem aos seus criadores.
+As fotos são prévias dos posts originais e pertencem aos seus criadores; as ilustrações decorativas das páginas são próprias. Não há preços nem encomendas neste site.
 
 ## Temas
 
